@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ramiz Hamza — Software Engineering student, developer and business operations professional.">
+  <meta name="theme-color" content="#0b1424">
+  <title>Ramiz Hamza | Software Engineer & Business Operations</title>
+  <style>
+    :root{--bg:#0b1424;--panel:#111f34;--panel2:#162740;--gold:#d6b36a;--gold2:#f0d69a;--text:#f4f1e9;--muted:#aab5c5;--line:rgba(214,179,106,.22);--max:1120px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 80% 0%,#1a2a43 0%,var(--bg) 48%);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(92%,var(--max));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,20,36,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{font-size:.88rem;color:var(--muted)}.navlinks a:hover{color:var(--gold2)}
+    .hero{padding:92px 0 76px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:55px;min-height:590px}
+    .eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:.2em;font-size:.75rem;font-weight:700}
+    h1{font-size:clamp(2.7rem,6vw,5.3rem);line-height:1.05;letter-spacing:-.045em;margin:18px 0}
+    h1 span{color:var(--gold)}
+    .lead{color:var(--muted);font-size:1.08rem;max-width:650px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;padding:12px 20px;border-radius:8px;font-weight:700;border:1px solid var(--gold);transition:.2s}
+    .primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#172033}.secondary{color:var(--gold2)}.btn:hover{transform:translateY(-2px)}
+    .portrait-wrap{justify-self:end;position:relative;width:min(100%,310px);aspect-ratio:4/5;border:1px solid var(--line);border-radius:18px;padding:12px;background:linear-gradient(145deg,rgba(214,179,106,.16),rgba(255,255,255,.02));box-shadow:0 25px 80px #0005}
+    .portrait{width:100%;height:100%;border-radius:12px;background:linear-gradient(145deg,#233653,#101b2c);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--gold2);padding:25px;border:1px dashed rgba(240,214,154,.4);font-size:.9rem}
+    .portrait img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:none}
+    section{padding:72px 0;border-top:1px solid rgba(255,255,255,.06)}
+    .section-kicker{color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:.2em;font-weight:800}
+    h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:8px 0 28px;letter-spacing:-.03em}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px}
+    .card{background:linear-gradient(145deg,rgba(22,39,64,.9),rgba(17,31,52,.9));border:1px solid var(--line);border-radius:14px;padding:25px}
+    .card p{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact{padding:16px;background:rgba(255,255,255,.025);border-radius:10px;border:1px solid rgba(255,255,255,.06)}
+    .fact small{display:block;color:var(--muted);font-size:.75rem}.fact strong{color:var(--gold2);font-size:.95rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .item h3{color:var(--gold2);margin-bottom:8px;font-size:1.08rem}.item p{font-size:.92rem}
+    .tags{display:flex;flex-wrap:wrap;gap:9px}.tag{border:1px solid var(--line);border-radius:30px;padding:8px 13px;color:var(--gold2);font-size:.88rem;background:#ffffff05}
+    .project-number{color:var(--gold);font-size:.75rem;letter-spacing:.14em;font-weight:800}
+    .timeline{display:grid;gap:16px}.timeline .card{border-left:3px solid var(--gold)}
+    .meta{color:var(--gold);font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .contact-link{display:block;padding:17px;border:1px solid var(--line);border-radius:10px;color:var(--gold2);overflow-wrap:anywhere}
+    footer{padding:30px 0;color:var(--muted);font-size:.85rem;text-align:center;border-top:1px solid var(--line)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px;gap:35px}.portrait-wrap{justify-self:start;width:220px}.about-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.navlinks a{font-size:.78rem}}
+    @media(max-width:540px){nav{align-items:flex-start;padding:16px 0;flex-direction:column}.navlinks{gap:10px 16px}.grid,.facts,.contact-grid{grid-template-columns:1fr}section{padding:55px 0}.hero{min-height:auto}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">RAMIZ <span>HAMZA</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#business">Business</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Software Engineering · Business Operations</div>
+      <h1>Ramiz <span>Hamza</span></h1>
+      <p class="lead">Software Engineering student, aspiring developer and business operations professional. I combine technical learning with hands-on experience managing day-to-day family business operations.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore My Work</a>
+        <a class="btn secondary" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+    <div class="portrait-wrap">
+      <div class="portrait">
+        <div id="photo-placeholder">YOUR PROFESSIONAL PHOTO<br><small>Replace assets/profile.jpg with your photo</small></div>
+        <img id="profile-photo" src="assets/profile.jpg" alt="Portrait of Ramiz Hamza">
+      </div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-kicker">A little about me</div><h2>Building skills. Taking responsibility.</h2>
+    <div class="about-grid">
+      <div class="card"><p>I am studying Software Engineering at The Islamia University of Bahawalpur. Alongside my studies, I take an active role in managing family-owned business operations, handling routine decisions and coordinating important matters with my father, who owns the businesses. I enjoy learning, solving practical problems and turning ideas into useful digital solutions.</p></div>
+      <div class="facts">
+        <div class="fact"><small>Education</small><strong>Software Engineering</strong></div>
+        <div class="fact"><small>University</small><strong>IUB, Bahawalpur</strong></div>
+        <div class="fact"><small>Expected Graduation</small><strong>2028</strong></div>
+        <div class="fact"><small>Based in</small><strong>Pakistan</strong></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-kicker">Technical toolkit</div><h2>Skills & technologies</h2>
+    <div class="tags">
+      <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Python</span>
+      <span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span>
+      <span class="tag">JavaScript</span><span class="tag">GitHub</span><span class="tag">FlutLab</span>
+      <span class="tag">WordPress</span><span class="tag">Digital Marketing</span>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-kicker">Selected work</div><h2>Projects</h2>
+    <div class="grid">
+      <article class="card item"><div class="project-number">PROJECT 01</div><h3>Banking System</h3><p>An academic software project focused on representing core banking-system workflows.</p></article>
+      <article class="card item"><div class="project-number">PROJECT 02</div><h3>SmartScan Calculator</h3><p>A Flutter-based calculator project with standard calculations and a scan-focused workflow.</p></article>
+      <article class="card item"><div class="project-number">PROJECT 03</div><h3>Gold LAB Testing</h3><p>A project concept focused on using measurement and density principles to estimate gold purity.</p></article>
+      <article class="card item"><div class="project-number">PROJECT 04</div><h3>Vehicle Tracking System</h3><p>A software project based on vehicle-location tracking and monitoring concepts.</p></article>
+    </div>
+  </div></section>
+
+  <section id="business"><div class="wrap">
+    <div class="section-kicker">Professional experience</div><h2>Business operations</h2>
+    <div class="timeline">
+      <div class="card">
+        <div class="meta">Family-owned businesses</div>
+        <h3>Business Operations Director</h3>
+        <p>Manage day-to-day operations and exercise delegated management authority across family-owned business activities. Coordinate major matters with the business owner, my father.</p>
+        <br><p><strong>Responsibilities include:</strong> operational management, customer relations, sales coordination, business administration and financial decision-making within delegated authority.</p>
+      </div>
+      <div class="card">
+        <div class="meta">Jewellery business</div>
+        <h3>Jewellery Business Operations</h3>
+        <p>Support and manage shop operations, customer dealing, sales and daily business activities. Gold-related practical skills were learned directly from my father.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-kicker">Academic background</div><h2>Education & certificates</h2>
+    <div class="grid">
+      <div class="card item"><h3>Software Engineering</h3><p>The Islamia University of Bahawalpur (IUB)<br>Started 2024 · Expected 2028</p></div>
+      <div class="card item"><h3>WordPress Workshop</h3><p>University workshop certificate.</p></div>
+      <div class="card item"><h3>Digital Marketing Workshop</h3><p>University workshop certificate.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-kicker">Let's connect</div><h2>Contact</h2>
+    <div class="contact-grid">
+      <a class="contact-link" href="https://www.linkedin.com/in/ramiz-hamza-92a4aa420/" target="_blank" rel="noopener">LinkedIn ↗<br><small>linkedin.com/in/ramiz-hamza-92a4aa420</small></a>
+      <a class="contact-link" href="mailto:ramizliaqat1763@gmail.com">Email ↗<br><small>ramizliaqat1763@gmail.com</small></a>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Ramiz Hamza · Personal Portfolio</div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const photo = document.getElementById('profile-photo');
+  photo.addEventListener('load', () => { photo.style.display = 'block'; document.getElementById('photo-placeholder').style.display = 'none'; });
+  photo.addEventListener('error', () => { photo.style.display = 'none'; });
+</script>
+</body>
+</html>
